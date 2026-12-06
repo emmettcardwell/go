@@ -18,6 +18,9 @@
       // Check if the hash exists in the index object
       if (hash && Object.prototype.hasOwnProperty.call(index, hash)) {
         window.location.replace(index[hash]);
+      } else {
+        alert("Invalid URL");
+        window.close();
       }
     }
 
@@ -29,6 +32,5 @@
   </script>
 </head>
 <body>
-  Redirecting...
 </body>
 </html>
